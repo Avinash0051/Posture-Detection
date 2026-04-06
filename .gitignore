@@ -1,0 +1,84 @@
+# Files
+.DS_Store
+
+# Python virtual environments
+myenv/
+
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Machine Learning Folders
+.ipynb_checkpoints/
+env/
+data/
+
+# Editor directories and files
+.vscode
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Vue clients
+package-lock.json
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+coverage
+*.local
+
+/cypress/videos/
+/cypress/screenshots/
+
+# Keras Tuner
+**/keras_tuner_dir
+
+# Django server
+__pycache__/
+db.sqlite3
+temp/
+
+# References
+github/
+web/*/static/media/
+web/*/static/images/
+web/*/static/assets/
+web/*/static/css/
+*.env
+# ---- Added for Posture Detection Project ----
+
+# Virtual environment (your project)
+myenv/
+venv/
+
+# ML model files
+*.pkl
+*.h5
+*.joblib
+
+# Videos (very important)
+*.mp4
+*.avi
+*.mov
+
+# Dataset files (optional)
+*.csv
+*.xlsx
+
+# Media outputs
+output/
+results/
